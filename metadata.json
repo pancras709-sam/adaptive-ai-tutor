@@ -1,0 +1,6 @@
+{
+  "name": "Genz Ai tutir",
+  "description": "Engaging AI Voice & Text Programming Tutor tailored for Gen Z learners with a sleek black & orange theme, adaptive skill calibrations, interactive visualizers, and Socratic mindset.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
